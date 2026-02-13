@@ -1,5 +1,14 @@
 # Recursos genealògics extrets de “AFIGEN – Bases de datos, Padrones...”
 
+## Recursos Catalunya
+
+- [Pagina genealogia](https://www.geneaweb.cat)
+- [Buidatges](https://www.scgenealogia.cat/docs/buidatges/index.htm)
+- [Genealogia del papiol](https://sites.google.com/site/genealogiesdelpapiol/fonts-documentals)
+- [https://www.clapclap.cat/u/embrancats/youtube/indexs-i-buidatges-eines-fonamentals-del-genealogista/](informacio sobre buidatges)
+- [Buidatges Castelldans](https://www.jovells.cat/esglesia/pabordies/BaptisCentre.html)
+
+
 ## 1. Recursos d’Espanya i del món hispànic (arxius, bases de dades, blocs)
 
 - [Abuelos Portugueses – Una ascendencia familiar en Canarias](https://segeheca.blogspot.com.es)  
